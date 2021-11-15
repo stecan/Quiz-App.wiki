@@ -24,4 +24,4 @@
 
 ***
 # 画面遷移図
-![](https://drive.google.com/file/d/1LI-1SMoOWdozbgoW_VK1WnkY1tapj33n/view?usp=sharing)
+![](https://drive.google.com/file/d/19DphAmj37ASypX12nLcumkPkvrF5kY8c/view?usp=sharing)
