@@ -31,6 +31,10 @@
 ***
 
 # 技術スタック
+・さくらサーバー
+・PHP（Laravel）
+・CSS（Fomantic-UI）
+
 
 ***
 
