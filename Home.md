@@ -31,9 +31,10 @@
 ***
 
 # 技術スタック
-* さくらサーバー<br>
-* PHP 8.0 フレームワーク：Laravel<br>
-* CSS（Fomantic-UI）<br>
+* さくらサーバー
+* PHP 8.0 フレームワーク：Laravel
+* CSS（Fomantic-UI）
+* js（Jquery）
 
 
 ***
